@@ -62,10 +62,18 @@ const GALLERY_PHOTOS = [
    Setiap string adalah satu paragraf.
    Bisa ditambah atau dikurangi paragrafnya.                       */
 const LETTER_PARAGRAPHS = [
-  "I wanted to send this the way old sailors used to send word home — sealed up, set adrift, and trusted to find its way to you.",
-  "Honestly, today is your day. I hope it feels exactly like that: unhurried, warm, and full of small good things. You literally deserve every bit of it.",
-  "Thank you for being the kind of person whose presence makes ordinary days feel like something worth remembering. Like, seriously, this little corner of the internet is just my small way of saying that.",
-  "However you spend today, I just hope you're surrounded by people who love you as much as I do. Happy birthday, you.",
+  "sekali lagi happy level up dayyy, nduttt. ",
+  "aku sempet mikir buat perlu gaa sih aku ngasih ini. jujur kaget sih diri aku sendiri bisa kepikiran hal kek gini tapi entah waktu aku liat give kecil ini, yang pertama kali terlintas di pikiran aku ya ulang tahun ko ndutt.",
+  "maybe ucapan ini gaa spesial, dan juga agak alay yaa?? haha. tapi aku tetap pengen ngasih sih. dan aku mo sampein satu hal yang mungkin sering ko lupain ndutt bahwa ko nggak sendirian.",
+  "di umurmu yang sekarang, aku tahu hidup ngga selalu berjalan sesuai yang ko mau. ada hari-hari yang berat, ada hal-hal yang bikin ko sangat  capek, ada kecewa yang mungkin nggak pernah ko ceritain ke siapa-siapa. kadang ko terlihat baik-baik aja didepan mamamu didepan semua orang, padahal sebenarnya lagi berusaha kuat sendirian.makanya di hari ulang tahun ko ini aku cuma berharap satu hal, semoga ko mulai lebih menghargai dirimu sendiri. semoga ko mulai sadar kalau masih banyak orang yang peduli sama mu. masih ada mama yang selalu ngedoainmu diem-diem. masih ada keluarga yang mau liat ko bahagia. dan di antara semua itu, ada aku juga yang diem-diem masih mantauin kabarmu.",
+  "aku nggak tahu sampai kapan kita bakal kek gini dalam cerita yang sama. aku juga ngga tau diriku sekarang masih bisa ngejagain ko apa ngga. tapi selama aku masih bisa, aku bakal tetep berusaha ada. maybe ngga selalu sempurna sih, mungkin juga nggak selalu tepat waktu, tapi percayalah ndutt aku masih benar-benar peduli samamu. ",
+  "Kalau suatu hari ko lagi capek, lagi sedih, lagi bingung sama hidup, atau bahkan merasa nggak ada yang bisa diajak cerita, aku harap ko ingat kalau masih ada aku yang bakalan dengerin ceritamu tanpa ngehakimi. aku selalu pengen liat ko baik baik aja kaya yang pernah aku bilang aku selalu liat ko bahagia. ",
+  "dan satu hal yang paling aku harapin lagi di umur ko yang ke 19 ini nanti tolong jangan terlalu keras sama dirimu sendiri lagi. jangan terlalu sering nyalahin diri sendiri. jangan cepet ngambil keputusan yang ngerugiin ko sendiri lagi. hari-hari, bulan-bulan, dan tahun-tahun kemarin mungkin udah cukup ngajarin ko banyak hal. sekarang saatnya ko pelan-pelan buat tumbuh jadi versi dirimu yang lebih baik. ",
+  "aku mo liat ko berhasil ndutt. aku pengen liat ko bahagia. aku pengen betul liat semua hal baik yang ko ceritain sama aku. ",
+  "terus makasih jugaa yaa ndutt ko udah mau jadi temenku, udah sedikit ngebuka pola pikirku, terus ngelakuin hal-hal seru yang belum pernah aku lakuin sebelumnya.  ",
+  "sekali lagi selamat 19 nduttt. selamat memasuki bab baru di hidupmu ini. semoga semua luka yang kemarin pelan pelan sembuh, semua doa yang belum kecapai jadi cepat tercapai, dan semua hal baik yang ko pantasin dapet dan dateng ngehampirimu satu per satu.  ",
+  "kadonya nyusul yaa nduttt hehe... ",
+  "see you in agustus ndutt👋🏻 ",
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
